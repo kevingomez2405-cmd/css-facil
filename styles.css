@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    border: 1px solid #000000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+}
+
+.cajacolor1 {
+    background-color: #4b3636;
+    height: 300px;
+}
+
+.cajacolor2 {
+    background-color: #6bf8f8;
+    height: 300px;
+}

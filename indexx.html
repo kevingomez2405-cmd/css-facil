@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pseudoelementos</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <div
+          class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 cajacolor1"
+        >
+          <h2 class="text-center">HEADER</h2>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::before</h4>
+          <p>Agrega contenido antes del elemento.</p>
+          <p class="demo-before">Texto con algo antes</p>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::after</h4>
+          <p>Agrega contenido después del elemento.</p>
+          <p class="demo-after">Texto con algo después</p>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::first-letter</h4>
+          <p>Da estilo a la primera letra.</p>
+          <p class="demo-letter">Mira la primera letra de este texto.</p>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::first-line</h4>
+          <p>Da estilo a la primera línea.</p>
+          <p class="demo-line">
+            Primera línea del párrafo.<br />Segunda línea del párrafo.
+          </p>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::selection</h4>
+          <p>Estilo del texto que seleccionas.</p>
+          <p class="demo-selection">Selecciona este texto con el mouse.</p>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::placeholder</h4>
+          <p>Estilo del texto de ayuda de un campo.</p>
+          <input
+            type="text"
+            class="demo-placeholder"
+            placeholder="Escribe tu nombre"
+          />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::marker</h4>
+          <p>Estilo de las viñetas de una lista.</p>
+          <ul class="demo-marker">
+            <li>Uno</li>
+            <li>Dos</li>
+            <li>Tres</li>
+          </ul>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::file-selector-button</h4>
+          <p>Estilo del botón para subir archivos.</p>
+          <input type="file" class="demo-file" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::backdrop</h4>
+          <p>Estilo del fondo detrás de una ventana.</p>
+          <button type="button" popovertarget="ventana">Abrir ventana</button>
+          <div id="ventana" class="demo-backdrop" popover>
+            Haz clic afuera para cerrar
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::details-content</h4>
+          <p>Estilo del contenido que se despliega.</p>
+          <details class="demo-details">
+            <summary>Ver más</summary>
+            <p>Contenido oculto</p>
+          </details>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-slider-thumb</h4>
+          <p>Estilo del control de una barra deslizante.</p>
+          <input type="range" class="demo-range" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-progress-value</h4>
+          <p>Estilo del avance de una barra de progreso.</p>
+          <progress class="demo-progress" value="70" max="100"></progress>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-scrollbar</h4>
+          <p>Estilo de la barra de desplazamiento.</p>
+          <div class="demo-scroll">
+            Línea 1<br />Línea 2<br />Línea 3<br />Línea 4<br />Línea 5<br />Línea
+            6
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-color-swatch</h4>
+          <p>Estilo de la muestra de un selector de color.</p>
+          <input type="color" class="demo-color" value="#ef476f" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-inner-spin-button</h4>
+          <p>Estilo de las flechas de un campo numérico.</p>
+          <input type="number" class="demo-number" value="5" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::part()</h4>
+          <p>Estilo de una parte de un componente.</p>
+          <div class="demo-part">
+            <template shadowrootmode="open"
+              ><p part="titulo">Soy una parte</p></template
+            >
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::slotted()</h4>
+          <p>Estilo del contenido que entra a un componente.</p>
+          <div>
+            <template shadowrootmode="open"
+              ><style>
+                ::slotted(span) {
+                  background-color: #f34040;
+                }</style
+              ><slot></slot></template
+            ><span>Texto insertado</span>
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::spelling-error</h4>
+          <p>Estilo de las palabras mal escritas.</p>
+          <div
+            class="demo-spelling"
+            contenteditable="true"
+            spellcheck="true"
+            lang="es"
+          >
+            Haz clic: holaa mundoo
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::picker(select)</h4>
+          <p>Estilo de la lista desplegable.</p>
+          <select class="demo-select">
+            <option>Opción 1</option>
+            <option>Opción 2</option>
+          </select>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::picker-icon</h4>
+          <p>Estilo de la flecha de una lista.</p>
+          <select class="demo-select demo-icon">
+            <option>Opción 1</option>
+            <option>Opción 2</option>
+          </select>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::checkmark</h4>
+          <p>Estilo del chulito de la opción elegida.</p>
+          <select class="demo-select demo-check">
+            <option>Opción 1</option>
+            <option>Opción 2</option>
+          </select>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-slider-runnable-track</h4>
+          <p>Estilo del riel de una barra deslizante.</p>
+          <input type="range" class="demo-track" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-progress-bar</h4>
+          <p>Estilo del fondo de una barra de progreso.</p>
+          <progress class="demo-bar" value="40" max="100"></progress>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-scrollbar-thumb</h4>
+          <p>Estilo de la parte que se arrastra al desplazar.</p>
+          <div class="demo-thumb">
+            Línea 1<br />Línea 2<br />Línea 3<br />Línea 4<br />Línea 5<br />Línea
+            6
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-scrollbar-track</h4>
+          <p>Estilo del riel de la barra de desplazamiento.</p>
+          <div class="demo-rail">
+            Línea 1<br />Línea 2<br />Línea 3<br />Línea 4<br />Línea 5<br />Línea
+            6
+          </div>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-search-cancel-button</h4>
+          <p>Estilo de la X de un buscador.</p>
+          <input type="search" class="demo-search" value="Borrar esto" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-calendar-picker-indicator</h4>
+          <p>Estilo del ícono del calendario.</p>
+          <input type="date" class="demo-date" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-datetime-edit</h4>
+          <p>Estilo del texto de una fecha.</p>
+          <input type="date" class="demo-datetext" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-meter-optimum-value</h4>
+          <p>Estilo del valor de un medidor.</p>
+          <meter class="demo-meter" value="0.7">70%</meter>
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 cajacolor2"
+        >
+          <h4>::-webkit-color-swatch-wrapper</h4>
+          <p>Estilo del marco de un selector de color.</p>
+          <input type="color" class="demo-wrapper" value="#0000ff" />
+        </div>
+        <div
+          class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 cajacolor1"
+        >
+          <h2 class="text-center">FOOTER</h2>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
