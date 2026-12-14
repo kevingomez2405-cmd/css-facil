@@ -1,0 +1,272 @@
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSS FACIL - Pseudoclases</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+
+        <!-- HEADER -->
+        <div class="col-12 cajacolor1">
+          <h2 class="text-center">HEADER</h2>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:hover</h4>
+          <p>Cambia el estilo al pasar el mouse.</p>
+          <button type="button" class="demo-hover">Pasa el mouse</button>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:active</h4>
+          <p>Cambia mientras mantienes el clic.</p>
+          <button type="button" class="demo-active">Mantén el clic</button>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:focus</h4>
+          <p>Cambia cuando el campo está seleccionado.</p>
+          <input type="text" class="demo-focus" placeholder="Haz clic aquí" />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:link</h4>
+          <p>Estilo de un enlace no visitado.</p>
+          <a class="demo-link" href="https://example.com/nuevo">
+            Enlace sin visitar
+          </a>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:visited</h4>
+          <p>Estilo de un enlace ya visitado.</p>
+          <a class="demo-visited" href="https://github.com/kevingomez2405-cmd">
+            Haz clic y vuelve
+          </a>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:checked</h4>
+          <p>Se aplica a una casilla marcada.</p>
+          <label>
+            <input type="checkbox" class="demo-checked" />
+            <span>Márcame</span>
+          </label>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:disabled</h4>
+          <p>Se aplica a un campo desactivado.</p>
+          <input
+            type="text"
+            class="demo-disabled"
+            value="No puedes escribir"
+            disabled
+          />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:enabled</h4>
+          <p>Se aplica a un campo activado.</p>
+          <input
+            type="text"
+            class="demo-enabled"
+            placeholder="Sí puedes escribir"
+          />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:valid</h4>
+          <p>Se aplica cuando el dato es correcto.</p>
+          <input type="email" class="demo-valid" value="ana@correo.com" />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:invalid</h4>
+          <p>Se aplica cuando el dato está mal.</p>
+          <input type="email" class="demo-invalid" value="ana" />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:last-child</h4>
+          <p>Selecciona el último hijo.</p>
+          <ul class="demo-last">
+            <li>Uno</li>
+            <li>Dos</li>
+            <li>Tres</li>
+            <li>Cuatro</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:last-of-type</h4>
+          <p>El último de su tipo de etiqueta.</p>
+          <div class="demo-lot">
+            <p>Primer párrafo</p>
+            <p>Último párrafo</p>
+            <span>Fin</span>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:only-of-type</h4>
+          <p>Cuando es el único de su tipo.</p>
+          <div class="demo-oot">
+            <p>Párrafo</p>
+            <span>Único span</span>
+            <p>Párrafo</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:empty</h4>
+          <p>Un elemento sin contenido.</p>
+          <div class="demo-empty"></div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:read-only</h4>
+          <p>Campo que solo se puede leer.</p>
+          <input
+            type="text"
+            class="demo-readonly"
+            value="Solo lectura"
+            readonly
+          />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:read-write</h4>
+          <p>Campo que se puede editar.</p>
+          <input type="text" class="demo-readwrite" value="Edítame" />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:optional</h4>
+          <p>Campo que no es obligatorio.</p>
+          <input type="text" class="demo-optional" placeholder="Opcional" />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:in-range</h4>
+          <p>Número dentro del rango (1 a 10).</p>
+          <input
+            type="number"
+            class="demo-inrange"
+            min="1"
+            max="10"
+            value="5"
+          />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:out-of-range</h4>
+          <p>Número fuera del rango (1 a 10).</p>
+          <input
+            type="number"
+            class="demo-outrange"
+            min="1"
+            max="10"
+            value="20"
+          />
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:indeterminate</h4>
+          <p>Opciones sin ninguna marcada.</p>
+          <label>
+            <input type="radio" name="op" class="demo-ind" />
+            <span>Opción A</span>
+          </label>
+          <label>
+            <input type="radio" name="op" class="demo-ind" />
+            <span>Opción B</span>
+          </label>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:default</h4>
+          <p>La opción que viene marcada por defecto.</p>
+          <label>
+            <input type="checkbox" class="demo-default" checked />
+            <span>Por defecto</span>
+          </label>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:focus-within</h4>
+          <p>El contenedor cambia si algo dentro tiene foco.</p>
+          <div class="demo-within">
+            <input type="text" placeholder="Haz clic aquí" />
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:focus-visible</h4>
+          <p>Foco visible, por ejemplo con la tecla Tab.</p>
+          <button type="button" class="demo-fv">Llega con Tab</button>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:target</h4>
+          <p>El elemento al que apunta el enlace.</p>
+          <a href="#meta">Ir al texto</a>
+          <p id="meta" class="demo-target">Texto de destino</p>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:is()</h4>
+          <p>Agrupa varios selectores.</p>
+          <div class="demo-is">
+            <p>Párrafo</p>
+            <span>Span</span>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:has()</h4>
+          <p>Selecciona según lo que tiene adentro.</p>
+          <div class="demo-has">
+            <label><input type="checkbox" /> Márcame</label>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-4 cajacolor2">
+          <h4>:not()</h4>
+          <p>Selecciona todo menos lo que indiques.</p>
+          <ul class="demo-not">
+            <li>Sí</li>
+            <li class="excluido">Este no</li>
+            <li>Sí</li>
+          </ul>
+        </div>
+<div class="col-12 col-md-6 col-xl-4 cajacolor2">
+  <h4>:nth-child()</h4>
+  <p>Selecciona un elemento según su posición.</p>
+
+  <ul class="demo-nth">
+    <li>Primer elemento</li>
+    <li>Segundo elemento</li>
+    <li>Tercer elemento</li>
+    <li>Cuarto elemento</li>
+  </ul>
+</div>
+<div class="col-12 col-md-6 col-xl-4 cajacolor2">
+  <h4>:first-child</h4>
+  <p>Selecciona el primer elemento de una lista.</p>
+
+  <ul class="demo-first">
+    <li>Primer elemento</li>
+    <li>Segundo elemento</li>
+    <li>Tercer elemento</li>
+  </ul>
+</div>
+<div class="col-12 col-md-6 col-xl-4 cajacolor2">
+  <h4>:nth-last-child()</h4>
+  <p>Selecciona un elemento contando desde el final.</p>
+
+  <ul class="demo-nth-last">
+    <li>Primer elemento</li>
+    <li>Segundo elemento</li>
+    <li>Tercer elemento</li>
+    <li>Cuarto elemento</li>
+  </ul>
+</div>
+<!-- FOOTER -->
+        <div class="col-12 cajacolor1">
+          <h2 class="text-center">FOOTER</h2>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
